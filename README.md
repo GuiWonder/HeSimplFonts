@@ -48,4 +48,4 @@ HeSimpl Fonts 是一套基于[思源黑体](https://github.com/adobe-fonts/sourc
 ## 👤 联系我
 
 如有任何建议或反馈，欢迎通过以下方式联系：
-*   **Email**: chunfengfly@outlook.com
+https://github.com/GuiWonder
